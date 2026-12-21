@@ -19,7 +19,7 @@
 
 ## By the numbers
 
-A snapshot of our repositories, 2026-12-20.
+A snapshot of our repositories, 2026-12-21.
 
 <table>
 <tr>
@@ -37,7 +37,7 @@ A snapshot of our repositories, 2026-12-20.
 Commits on the default branches of our active projects, the languages they are written in and how they split across areas.
 
 <p align="center">
-  <picture><img src="assets/activity.svg" width="100%" alt="Weekly commits on the default branches of our active projects over the last 52 weeks: 267 in total, at most 80 in one week."></picture>
+  <picture><img src="assets/activity.svg" width="100%" alt="Weekly commits on the default branches of our active projects over the last 52 weeks: 267 in total, at most 65 in one week."></picture>
 </p>
 
 ### Languages
