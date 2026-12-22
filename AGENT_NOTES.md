@@ -37,6 +37,9 @@ Append or update your own entries only; never write secrets, personal data or pr
 
 ## Recent Handoffs
 
+- **2026-12-22, Claude Code: archived forks left out of the profile, status: PR open.** The forks table and the fork
+  count cover active public forks only (`compute` in `scripts/profile.py`). Replaces the older pull request that edited
+  the README by hand. Added `CLAUDE.md`, which only points to `AGENTS.md`.
 - **2026-12-17, Claude Code: auto-updating tech card, status: merged by Claude at the user's request** (the user
   asked for every change of that session to be committed and merged). Branch `feat/profile-auto-tech`. Topics were
   set on the active repositories with the user's approval. Verified: unit tests, a local run against the real

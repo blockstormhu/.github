@@ -149,11 +149,10 @@ class ComputeTests(unittest.TestCase):
         self.assertEqual(shares[-1].name, "Other")
         self.assertEqual(p.language_shares({}), ())
 
-    def test_only_public_forks_maintained_first(self) -> None:
+    def test_only_public_forks_that_are_not_archived(self) -> None:
         s = stats()
-        self.assertEqual([f.label for f in s.forks], ["Upstream", "old-fork"])
+        self.assertEqual([f.label for f in s.forks], ["Upstream"])
         self.assertEqual(s.forks[0].updated, "2026-06-12")
-        self.assertEqual(s.forks[1].updated, "")
         self.assertEqual(s.maintained_forks, 1)
 
 
@@ -499,7 +498,7 @@ class ReadmeTests(unittest.TestCase):
         self.assertIn("A snapshot of our repositories, 2026-06-15.", readme)
         self.assertIn("<b>10</b><br><sub>REPOSITORIES</sub><br><sub>7 private · 3 public</sub>", readme)
         self.assertIn("<b>208</b><br><sub>COMMITS</sub>", readme)
-        self.assertIn("<b>2</b><br><sub>OPEN-SOURCE FORKS</sub><br><sub>1 maintained</sub>", readme)
+        self.assertIn("<b>1</b><br><sub>OPEN-SOURCE FORKS</sub><br><sub>1 maintained</sub>", readme)
 
     def test_only_buttons_and_tech_badges_are_links_around_images(self) -> None:
         readme = self.readme()
@@ -530,9 +529,7 @@ class ReadmeTests(unittest.TestCase):
         self.assertIn(f'<a href="https://github.com/{ORG}/upstream-fork"><b>Upstream</b></a>', section)
         self.assertIn('<a href="https://github.com/someone/Upstream">someone/Upstream</a>', section)
         self.assertIn("<td>2026-06-12</td><td>maintained</td>", section)
-        self.assertIn(f'<a href="https://github.com/{ORG}/old-fork"><b>old-fork</b></a></td><td>unknown</td>'
-                      "<td>never</td><td>archived</td>", section)
-        self.assertLess(section.index("Upstream"), section.index("old-fork"))
+        self.assertNotIn("old-fork", readme)
 
     def test_odd_upstream_names_are_not_linked(self) -> None:
         s = replace(stats(), forks=(p.Fork("x", 'evil"/<x>', False, ""),))
