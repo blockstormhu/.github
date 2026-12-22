@@ -19,7 +19,7 @@
 
 ## By the numbers
 
-A snapshot of our repositories, 2026-12-21.
+A snapshot of our repositories, 2026-12-22.
 
 <table>
 <tr>
