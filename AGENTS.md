@@ -56,7 +56,7 @@ No dependencies beyond Python 3.11+ and the GitHub CLI.
 - Public-mode output and errors go to public Actions logs: never print repository names, descriptions or API paths.
   A finding names the file, or withholds the file name when the name itself leaks.
 - Private repositories appear on the profile only as totals (counts, language shares, commit totals, technologies);
-  nothing per repository. The forks table lists public forks only.
+  nothing per repository. The forks table lists public forks that are not archived.
 - The output is deterministic: the README and every generated image are drawn only from `stats.json`,
   `content.json` and `TECH`. The snapshot date in By the numbers changes only when the numbers change, so a run
   without a real change writes the same bytes and commits nothing.

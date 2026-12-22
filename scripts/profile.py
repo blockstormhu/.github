@@ -255,7 +255,7 @@ class Stats:
     areas: tuple[tuple[str, int], ...]  # display order, empty areas dropped
     languages: tuple[Language, ...]  # largest first, "Other" last
     language_count: int
-    forks: tuple[Fork, ...]  # public forks only, maintained first
+    forks: tuple[Fork, ...]  # public, not archived
     # Technologies our active projects use, by category; only names from tech_badges.TECH, never repository text.
     tech: tuple[tuple[str, tuple[str, ...]], ...]
 
@@ -362,7 +362,7 @@ def compute(snapshot: Snapshot, org: str) -> Stats:
     forks = sorted(
         (Fork(r.name, snapshot.upstreams.get(r.name, ""), r.archived,
               f"{r.pushed_at:%Y-%m-%d}" if r.pushed_at else "")
-         for r in repos if r.fork and not r.private),
+         for r in repos if r.fork and not r.private and not r.archived),
         key=lambda f: (f.archived, f.label.lower(), f.name),
     )
     return Stats(
