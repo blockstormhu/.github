@@ -2,11 +2,11 @@
   "date": "2026-12-22",
   "org": "blockstormhu",
   "repositories": {
-    "total": 31,
-    "private": 24,
+    "total": 32,
+    "private": 25,
     "public": 7
   },
-  "active_projects": 20,
+  "active_projects": 21,
   "committed_4w": 20,
   "commits_12m": 267,
   "weekly_commits": [0, 0, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 14, 2, 0, 4, 0, 0, 0, 0, 0, 0, 1, 5, 0, 8, 25, 26, 65, 29, 11, 1, 28, 11],
@@ -17,7 +17,7 @@
     },
     {
       "name": "Web apps",
-      "projects": 4
+      "projects": 5
     },
     {
       "name": "Extensions",
@@ -102,12 +102,6 @@
       "name": "mc-znpcsplus-fork",
       "upstream": "Pyrbu/ZNPCsPlus",
       "archived": false,
-      "updated": "2026-11-19"
-    },
-    {
-      "name": "archive-pelican-enhanced-server-sorter-fork",
-      "upstream": "pelican-plugins-community/enhanced-server-sorter",
-      "archived": true,
       "updated": "2026-11-19"
     }
   ],

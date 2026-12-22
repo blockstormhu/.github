@@ -23,12 +23,12 @@ A snapshot of our repositories, 2026-12-22.
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>31</b><br><sub>REPOSITORIES</sub><br><sub>24 private · 7 public</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>20</b><br><sub>ACTIVE PROJECTS</sub><br><sub>in 5 areas</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>32</b><br><sub>REPOSITORIES</sub><br><sub>25 private · 7 public</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>21</b><br><sub>ACTIVE PROJECTS</sub><br><sub>in 5 areas</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>267</b><br><sub>COMMITS</sub><br><sub>last 12 months</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>20</b><br><sub>ACTIVE LATELY</sub><br><sub>projects, last 4 weeks</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>12</b><br><sub>LANGUAGES</sub><br><sub>in active projects</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>6</b><br><sub>OPEN-SOURCE FORKS</sub><br><sub>5 maintained</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>5</b><br><sub>OPEN-SOURCE FORKS</sub><br><sub>5 maintained</sub></td>
 </tr>
 </table>
 
@@ -46,12 +46,12 @@ Commits on the default branches of our active projects, the languages they are w
 
 <picture><img src="assets/swatch-0.svg" width="12" height="12" alt=""></picture> Java <b>70.5%</b> &nbsp; <picture><img src="assets/swatch-1.svg" width="12" height="12" alt=""></picture> TypeScript <b>23.1%</b> &nbsp; <picture><img src="assets/swatch-2.svg" width="12" height="12" alt=""></picture> Python <b>1.6%</b> &nbsp; <picture><img src="assets/swatch-3.svg" width="12" height="12" alt=""></picture> CSS <b>1.5%</b> &nbsp; <picture><img src="assets/swatch-4.svg" width="12" height="12" alt=""></picture> Shell <b>1.4%</b> &nbsp; <picture><img src="assets/swatch-5.svg" width="12" height="12" alt=""></picture> Other (Jinja, JavaScript, Rust, Dockerfile, Kotlin, HTML, PLpgSQL) <b>1.9%</b>
 
-<sub>Share of code in our 20 active projects; forks and archived repositories are not counted.</sub>
+<sub>Share of code in our 21 active projects; forks and archived repositories are not counted.</sub>
 
 ### Projects per area
 
 <p align="center">
-  <picture><img src="assets/areas.svg" width="100%" alt="Active projects per area: Minecraft plugins 10, Web apps 4, Extensions 4, Bots 1, Infrastructure 1"></picture>
+  <picture><img src="assets/areas.svg" width="100%" alt="Active projects per area: Minecraft plugins 10, Web apps 5, Extensions 4, Bots 1, Infrastructure 1"></picture>
 </p>
 
 ## What we build
@@ -61,7 +61,7 @@ Everything our network runs on is our own work, from the plugins players see to 
 <table>
 <tr><th align="left">Area</th><th align="right">Active projects</th><th align="left">What we build there</th></tr>
 <tr><td><b>Minecraft plugins</b></td><td align="right">10</td><td>Gameplay, moderation and network features for our Minecraft servers.</td></tr>
-<tr><td><b>Web apps</b></td><td align="right">4</td><td>Web applications for our players and for the team.</td></tr>
+<tr><td><b>Web apps</b></td><td align="right">5</td><td>Web applications for our players and for the team.</td></tr>
 <tr><td><b>Extensions</b></td><td align="right">4</td><td>Extensions for the software we run our servers with.</td></tr>
 <tr><td><b>Bots</b></td><td align="right">1</td><td>Bots for our community and for the team.</td></tr>
 <tr><td><b>Infrastructure</b></td><td align="right">1</td><td>Servers, networking, monitoring and backups, managed as code.</td></tr>
@@ -78,7 +78,6 @@ Open-source projects we depend on and keep public forks of.
 <tr><td><a href="https://github.com/blockstormhu/mc-intave-fork"><b>intave</b></a></td><td><a href="https://github.com/intave/intave">intave/intave</a></td><td>2026-12-17</td><td>maintained</td></tr>
 <tr><td><a href="https://github.com/blockstormhu/mc-phantomworlds-fork"><b>PhantomWorlds</b></a></td><td><a href="https://github.com/TheNewEconomy/PhantomWorlds">TheNewEconomy/PhantomWorlds</a></td><td>2026-12-14</td><td>maintained</td></tr>
 <tr><td><a href="https://github.com/blockstormhu/mc-znpcsplus-fork"><b>ZNPCsPlus</b></a></td><td><a href="https://github.com/Pyrbu/ZNPCsPlus">Pyrbu/ZNPCsPlus</a></td><td>2026-11-19</td><td>maintained</td></tr>
-<tr><td><a href="https://github.com/blockstormhu/archive-pelican-enhanced-server-sorter-fork"><b>enhanced-server-sorter</b></a></td><td><a href="https://github.com/pelican-plugins-community/enhanced-server-sorter">pelican-plugins-community/enhanced-server-sorter</a></td><td>2026-11-19</td><td>archived</td></tr>
 </table>
 
 <sub>Each fork keeps its original license; changes we make there are released under the same terms.</sub>
