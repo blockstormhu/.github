@@ -19,16 +19,16 @@
 
 ## By the numbers
 
-A snapshot of our repositories, 2026-12-22.
+A snapshot of our repositories, 2026-12-23.
 
 <table>
 <tr>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>32</b><br><sub>REPOSITORIES</sub><br><sub>25 private · 7 public</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>21</b><br><sub>ACTIVE PROJECTS</sub><br><sub>in 5 areas</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>267</b><br><sub>COMMITS</sub><br><sub>last 12 months</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>20</b><br><sub>ACTIVE LATELY</sub><br><sub>projects, last 4 weeks</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>288</b><br><sub>COMMITS</sub><br><sub>last 12 months</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>21</b><br><sub>ACTIVE LATELY</sub><br><sub>projects, last 4 weeks</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>12</b><br><sub>LANGUAGES</sub><br><sub>in active projects</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>5</b><br><sub>OPEN-SOURCE FORKS</sub><br><sub>5 maintained</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>4</b><br><sub>OPEN-SOURCE FORKS</sub><br><sub>4 maintained</sub></td>
 </tr>
 </table>
 
@@ -37,14 +37,14 @@ A snapshot of our repositories, 2026-12-22.
 Commits on the default branches of our active projects, the languages they are written in and how they split across areas.
 
 <p align="center">
-  <picture><img src="assets/activity.svg" width="100%" alt="Weekly commits on the default branches of our active projects over the last 52 weeks: 267 in total, at most 65 in one week."></picture>
+  <picture><img src="assets/activity.svg" width="100%" alt="Weekly commits on the default branches of our active projects over the last 52 weeks: 288 in total, at most 65 in one week."></picture>
 </p>
 
 ### Languages
 
-<picture><img src="assets/languages.svg" width="100%" alt="Share of code by language in our active projects: Java 70.5%, TypeScript 23.1%, Python 1.6%, CSS 1.5%, Shell 1.4%, Other 1.9%"></picture>
+<picture><img src="assets/languages.svg" width="100%" alt="Share of code by language in our active projects: Java 59.5%, TypeScript 34.1%, CSS 2.1%, Python 1.3%, Shell 1.2%, Other 1.8%"></picture>
 
-<picture><img src="assets/swatch-0.svg" width="12" height="12" alt=""></picture> Java <b>70.5%</b> &nbsp; <picture><img src="assets/swatch-1.svg" width="12" height="12" alt=""></picture> TypeScript <b>23.1%</b> &nbsp; <picture><img src="assets/swatch-2.svg" width="12" height="12" alt=""></picture> Python <b>1.6%</b> &nbsp; <picture><img src="assets/swatch-3.svg" width="12" height="12" alt=""></picture> CSS <b>1.5%</b> &nbsp; <picture><img src="assets/swatch-4.svg" width="12" height="12" alt=""></picture> Shell <b>1.4%</b> &nbsp; <picture><img src="assets/swatch-5.svg" width="12" height="12" alt=""></picture> Other (Jinja, JavaScript, Rust, Dockerfile, Kotlin, HTML, PLpgSQL) <b>1.9%</b>
+<picture><img src="assets/swatch-0.svg" width="12" height="12" alt=""></picture> Java <b>59.5%</b> &nbsp; <picture><img src="assets/swatch-1.svg" width="12" height="12" alt=""></picture> TypeScript <b>34.1%</b> &nbsp; <picture><img src="assets/swatch-2.svg" width="12" height="12" alt=""></picture> CSS <b>2.1%</b> &nbsp; <picture><img src="assets/swatch-3.svg" width="12" height="12" alt=""></picture> Python <b>1.3%</b> &nbsp; <picture><img src="assets/swatch-4.svg" width="12" height="12" alt=""></picture> Shell <b>1.2%</b> &nbsp; <picture><img src="assets/swatch-5.svg" width="12" height="12" alt=""></picture> Other (Jinja, Rust, JavaScript, Dockerfile, Kotlin, HTML, PLpgSQL) <b>1.8%</b>
 
 <sub>Share of code in our 21 active projects; forks and archived repositories are not counted.</sub>
 
@@ -74,10 +74,9 @@ Open-source projects we depend on and keep public forks of.
 <table>
 <tr><th align="left">Project</th><th align="left">Forked from</th><th align="left">Last updated</th><th align="left">Status</th></tr>
 <tr><td><a href="https://github.com/blockstormhu/mc-fastasyncworldedit-legacy-fork"><b>FastAsyncWorldEdit-Legacy</b></a></td><td><a href="https://github.com/RefineDevelopment/FastAsyncWorldEdit-Legacy">RefineDevelopment/FastAsyncWorldEdit-Legacy</a></td><td>2026-11-19</td><td>maintained</td></tr>
-<tr><td><a href="https://github.com/blockstormhu/mc-gen-splitting-fork"><b>Gen-Splitting</b></a></td><td><a href="https://github.com/MetallicGoat/Gen-Splitting">MetallicGoat/Gen-Splitting</a></td><td>2026-11-19</td><td>maintained</td></tr>
 <tr><td><a href="https://github.com/blockstormhu/mc-intave-fork"><b>intave</b></a></td><td><a href="https://github.com/intave/intave">intave/intave</a></td><td>2026-12-17</td><td>maintained</td></tr>
-<tr><td><a href="https://github.com/blockstormhu/mc-phantomworlds-fork"><b>PhantomWorlds</b></a></td><td><a href="https://github.com/TheNewEconomy/PhantomWorlds">TheNewEconomy/PhantomWorlds</a></td><td>2026-12-14</td><td>maintained</td></tr>
-<tr><td><a href="https://github.com/blockstormhu/mc-znpcsplus-fork"><b>ZNPCsPlus</b></a></td><td><a href="https://github.com/Pyrbu/ZNPCsPlus">Pyrbu/ZNPCsPlus</a></td><td>2026-11-19</td><td>maintained</td></tr>
+<tr><td><a href="https://github.com/blockstormhu/mc-phantomworlds-fork"><b>PhantomWorlds</b></a></td><td><a href="https://github.com/TheNewEconomy/PhantomWorlds">TheNewEconomy/PhantomWorlds</a></td><td>2026-12-22</td><td>maintained</td></tr>
+<tr><td><a href="https://github.com/blockstormhu/mc-znpcsplus-fork"><b>ZNPCsPlus</b></a></td><td><a href="https://github.com/Pyrbu/ZNPCsPlus">Pyrbu/ZNPCsPlus</a></td><td>2026-12-22</td><td>maintained</td></tr>
 </table>
 
 <sub>Each fork keeps its original license; changes we make there are released under the same terms.</sub>
