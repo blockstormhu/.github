@@ -41,6 +41,14 @@ issue templates, and the profile generator. **This repository is public.**
 
 No dependencies beyond Python 3.11+ and the GitHub CLI.
 
+## README
+
+- **README:** `README.md` (the root one) is always kept up to date: a change that affects what it says (features,
+  platforms, requirements, status, links) updates it in the same commit. It stays short and in the shared BlockStorm
+  design. Tutorials, setup guides and references go to the GitHub wiki, not into the README.
+- **Shared images:** the project READMEs load `profile/assets/hero.svg` and `profile/assets/badges/*.svg` from `main` by
+  URL. Those files must not be renamed or removed.
+
 ## Rules
 
 - **Never name a private repository in this repository**: not in the README, the assets, the scripts, the tests,
