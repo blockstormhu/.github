@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "org": "blockstormhu",
   "repositories": {
-    "total": 32,
-    "private": 25,
+    "total": 34,
+    "private": 27,
     "public": 7
   },
-  "active_projects": 21,
-  "committed_4w": 21,
-  "commits_12m": 288,
-  "weekly_commits": [0, 0, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 14, 2, 1, 3, 0, 0, 0, 0, 0, 0, 1, 5, 0, 29, 4, 26, 65, 30, 10, 1, 28, 32],
+  "active_projects": 23,
+  "committed_4w": 22,
+  "commits_12m": 386,
+  "weekly_commits": [0, 0, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 4, 13, 2, 4, 0, 0, 0, 0, 0, 0, 0, 1, 5, 0, 33, 0, 26, 65, 30, 10, 1, 32, 126],
   "areas": [
     {
       "name": "Minecraft plugins",
-      "projects": 10
+      "projects": 11
     },
     {
       "name": "Web apps",
@@ -21,7 +21,7 @@
     },
     {
       "name": "Extensions",
-      "projects": 4
+      "projects": 5
     },
     {
       "name": "Bots",
@@ -35,36 +35,36 @@
   "languages": [
     {
       "name": "Java",
-      "percent": 59.5,
+      "percent": 55.1,
       "includes": []
     },
     {
       "name": "TypeScript",
-      "percent": 34.1,
+      "percent": 35.9,
+      "includes": []
+    },
+    {
+      "name": "Rust",
+      "percent": 2.8,
       "includes": []
     },
     {
       "name": "CSS",
-      "percent": 2.1,
+      "percent": 2.3,
       "includes": []
     },
     {
       "name": "Python",
-      "percent": 1.3,
-      "includes": []
-    },
-    {
-      "name": "Shell",
-      "percent": 1.2,
+      "percent": 1.5,
       "includes": []
     },
     {
       "name": "Other",
-      "percent": 1.8,
+      "percent": 2.5,
       "includes": [
-        "Jinja",
-        "Rust",
+        "Shell",
         "JavaScript",
+        "Jinja",
         "Dockerfile",
         "Kotlin",
         "HTML",
@@ -78,7 +78,7 @@
       "name": "mc-fastasyncworldedit-legacy-fork",
       "upstream": "RefineDevelopment/FastAsyncWorldEdit-Legacy",
       "archived": false,
-      "updated": "2026-11-19"
+      "updated": "2026-12-23"
     },
     {
       "name": "mc-intave-fork",
@@ -90,13 +90,13 @@
       "name": "mc-phantomworlds-fork",
       "upstream": "TheNewEconomy/PhantomWorlds",
       "archived": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "name": "mc-znpcsplus-fork",
       "upstream": "Pyrbu/ZNPCsPlus",
       "archived": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-24"
     }
   ],
   "tech": [
