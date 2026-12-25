@@ -19,14 +19,14 @@
 
 ## By the numbers
 
-A snapshot of our repositories, 2026-12-24.
+A snapshot of our repositories, 2026-12-25.
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>34</b><br><sub>REPOSITORIES</sub><br><sub>27 private · 7 public</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>23</b><br><sub>ACTIVE PROJECTS</sub><br><sub>in 5 areas</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>386</b><br><sub>COMMITS</sub><br><sub>last 12 months</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>22</b><br><sub>ACTIVE LATELY</sub><br><sub>projects, last 4 weeks</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>37</b><br><sub>REPOSITORIES</sub><br><sub>30 private · 7 public</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>26</b><br><sub>ACTIVE PROJECTS</sub><br><sub>in 5 areas</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>479</b><br><sub>COMMITS</sub><br><sub>last 12 months</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>26</b><br><sub>ACTIVE LATELY</sub><br><sub>projects, last 4 weeks</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>12</b><br><sub>LANGUAGES</sub><br><sub>in active projects</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>4</b><br><sub>OPEN-SOURCE FORKS</sub><br><sub>4 maintained</sub></td>
 </tr>
@@ -37,21 +37,21 @@ A snapshot of our repositories, 2026-12-24.
 Commits on the default branches of our active projects, the languages they are written in and how they split across areas.
 
 <p align="center">
-  <picture><img src="assets/activity.svg" width="100%" alt="Weekly commits on the default branches of our active projects over the last 52 weeks: 386 in total, at most 126 in one week."></picture>
+  <picture><img src="assets/activity.svg" width="100%" alt="Weekly commits on the default branches of our active projects over the last 52 weeks: 479 in total, at most 216 in one week."></picture>
 </p>
 
 ### Languages
 
-<picture><img src="assets/languages.svg" width="100%" alt="Share of code by language in our active projects: Java 55.1%, TypeScript 35.9%, Rust 2.8%, CSS 2.3%, Python 1.5%, Other 2.5%"></picture>
+<picture><img src="assets/languages.svg" width="100%" alt="Share of code by language in our active projects: Java 60.8%, TypeScript 31.1%, Rust 2.4%, CSS 2.0%, Python 1.4%, Other 2.3%"></picture>
 
-<picture><img src="assets/swatch-0.svg" width="12" height="12" alt=""></picture> Java <b>55.1%</b> &nbsp; <picture><img src="assets/swatch-1.svg" width="12" height="12" alt=""></picture> TypeScript <b>35.9%</b> &nbsp; <picture><img src="assets/swatch-2.svg" width="12" height="12" alt=""></picture> Rust <b>2.8%</b> &nbsp; <picture><img src="assets/swatch-3.svg" width="12" height="12" alt=""></picture> CSS <b>2.3%</b> &nbsp; <picture><img src="assets/swatch-4.svg" width="12" height="12" alt=""></picture> Python <b>1.5%</b> &nbsp; <picture><img src="assets/swatch-5.svg" width="12" height="12" alt=""></picture> Other (Shell, JavaScript, Jinja, Dockerfile, Kotlin, HTML, PLpgSQL) <b>2.5%</b>
+<picture><img src="assets/swatch-0.svg" width="12" height="12" alt=""></picture> Java <b>60.8%</b> &nbsp; <picture><img src="assets/swatch-1.svg" width="12" height="12" alt=""></picture> TypeScript <b>31.1%</b> &nbsp; <picture><img src="assets/swatch-2.svg" width="12" height="12" alt=""></picture> Rust <b>2.4%</b> &nbsp; <picture><img src="assets/swatch-3.svg" width="12" height="12" alt=""></picture> CSS <b>2.0%</b> &nbsp; <picture><img src="assets/swatch-4.svg" width="12" height="12" alt=""></picture> Python <b>1.4%</b> &nbsp; <picture><img src="assets/swatch-5.svg" width="12" height="12" alt=""></picture> Other (Shell, Jinja, JavaScript, Dockerfile, Kotlin, HTML, PLpgSQL) <b>2.3%</b>
 
-<sub>Share of code in our 23 active projects; forks and archived repositories are not counted.</sub>
+<sub>Share of code in our 26 active projects; forks and archived repositories are not counted.</sub>
 
 ### Projects per area
 
 <p align="center">
-  <picture><img src="assets/areas.svg" width="100%" alt="Active projects per area: Minecraft plugins 11, Web apps 5, Extensions 5, Bots 1, Infrastructure 1"></picture>
+  <picture><img src="assets/areas.svg" width="100%" alt="Active projects per area: Minecraft plugins 14, Web apps 5, Extensions 5, Bots 1, Infrastructure 1"></picture>
 </p>
 
 ## What we build
@@ -60,7 +60,7 @@ Everything our network runs on is our own work, from the plugins players see to 
 
 <table>
 <tr><th align="left">Area</th><th align="right">Active projects</th><th align="left">What we build there</th></tr>
-<tr><td><b>Minecraft plugins</b></td><td align="right">11</td><td>Gameplay, moderation and network features for our Minecraft servers.</td></tr>
+<tr><td><b>Minecraft plugins</b></td><td align="right">14</td><td>Gameplay, moderation and network features for our Minecraft servers.</td></tr>
 <tr><td><b>Web apps</b></td><td align="right">5</td><td>Web applications for our players and for the team.</td></tr>
 <tr><td><b>Extensions</b></td><td align="right">5</td><td>Extensions for the software we run our servers with.</td></tr>
 <tr><td><b>Bots</b></td><td align="right">1</td><td>Bots for our community and for the team.</td></tr>
@@ -73,9 +73,9 @@ Open-source projects we depend on and keep public forks of.
 
 <table>
 <tr><th align="left">Project</th><th align="left">Forked from</th><th align="left">Last updated</th><th align="left">Status</th></tr>
-<tr><td><a href="https://github.com/blockstormhu/mc-fastasyncworldedit-legacy-fork"><b>FastAsyncWorldEdit-Legacy</b></a></td><td><a href="https://github.com/RefineDevelopment/FastAsyncWorldEdit-Legacy">RefineDevelopment/FastAsyncWorldEdit-Legacy</a></td><td>2026-12-23</td><td>maintained</td></tr>
-<tr><td><a href="https://github.com/blockstormhu/mc-intave-fork"><b>intave</b></a></td><td><a href="https://github.com/intave/intave">intave/intave</a></td><td>2026-12-17</td><td>maintained</td></tr>
-<tr><td><a href="https://github.com/blockstormhu/mc-phantomworlds-fork"><b>PhantomWorlds</b></a></td><td><a href="https://github.com/TheNewEconomy/PhantomWorlds">TheNewEconomy/PhantomWorlds</a></td><td>2026-12-23</td><td>maintained</td></tr>
+<tr><td><a href="https://github.com/blockstormhu/mc-fastasyncworldedit-legacy-fork"><b>FastAsyncWorldEdit-Legacy</b></a></td><td><a href="https://github.com/RefineDevelopment/FastAsyncWorldEdit-Legacy">RefineDevelopment/FastAsyncWorldEdit-Legacy</a></td><td>2026-12-24</td><td>maintained</td></tr>
+<tr><td><a href="https://github.com/blockstormhu/mc-intave-fork"><b>intave</b></a></td><td><a href="https://github.com/intave/intave">intave/intave</a></td><td>2026-12-24</td><td>maintained</td></tr>
+<tr><td><a href="https://github.com/blockstormhu/mc-phantomworlds-fork"><b>PhantomWorlds</b></a></td><td><a href="https://github.com/TheNewEconomy/PhantomWorlds">TheNewEconomy/PhantomWorlds</a></td><td>2026-12-24</td><td>maintained</td></tr>
 <tr><td><a href="https://github.com/blockstormhu/mc-znpcsplus-fork"><b>ZNPCsPlus</b></a></td><td><a href="https://github.com/Pyrbu/ZNPCsPlus">Pyrbu/ZNPCsPlus</a></td><td>2026-12-24</td><td>maintained</td></tr>
 </table>
 

@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "org": "blockstormhu",
   "repositories": {
-    "total": 34,
-    "private": 27,
+    "total": 37,
+    "private": 30,
     "public": 7
   },
-  "active_projects": 23,
-  "committed_4w": 22,
-  "commits_12m": 386,
-  "weekly_commits": [0, 0, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 4, 13, 2, 4, 0, 0, 0, 0, 0, 0, 0, 1, 5, 0, 33, 0, 26, 65, 30, 10, 1, 32, 126],
+  "active_projects": 26,
+  "committed_4w": 26,
+  "commits_12m": 479,
+  "weekly_commits": [0, 0, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 7, 8, 1, 4, 0, 0, 0, 0, 0, 0, 0, 1, 5, 0, 33, 14, 24, 80, 3, 10, 1, 35, 216],
   "areas": [
     {
       "name": "Minecraft plugins",
-      "projects": 11
+      "projects": 14
     },
     {
       "name": "Web apps",
@@ -35,36 +35,36 @@
   "languages": [
     {
       "name": "Java",
-      "percent": 55.1,
+      "percent": 60.8,
       "includes": []
     },
     {
       "name": "TypeScript",
-      "percent": 35.9,
+      "percent": 31.1,
       "includes": []
     },
     {
       "name": "Rust",
-      "percent": 2.8,
+      "percent": 2.4,
       "includes": []
     },
     {
       "name": "CSS",
-      "percent": 2.3,
+      "percent": 2.0,
       "includes": []
     },
     {
       "name": "Python",
-      "percent": 1.5,
+      "percent": 1.4,
       "includes": []
     },
     {
       "name": "Other",
-      "percent": 2.5,
+      "percent": 2.3,
       "includes": [
         "Shell",
-        "JavaScript",
         "Jinja",
+        "JavaScript",
         "Dockerfile",
         "Kotlin",
         "HTML",
@@ -78,19 +78,19 @@
       "name": "mc-fastasyncworldedit-legacy-fork",
       "upstream": "RefineDevelopment/FastAsyncWorldEdit-Legacy",
       "archived": false,
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "name": "mc-intave-fork",
       "upstream": "intave/intave",
       "archived": false,
-      "updated": "2026-12-17"
+      "updated": "2026-12-24"
     },
     {
       "name": "mc-phantomworlds-fork",
       "upstream": "TheNewEconomy/PhantomWorlds",
       "archived": false,
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "name": "mc-znpcsplus-fork",
