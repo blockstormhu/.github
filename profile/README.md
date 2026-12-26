@@ -19,13 +19,13 @@
 
 ## By the numbers
 
-A snapshot of our repositories, 2026-12-25.
+A snapshot of our repositories, 2026-12-26.
 
 <table>
 <tr>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>37</b><br><sub>REPOSITORIES</sub><br><sub>30 private · 7 public</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>26</b><br><sub>ACTIVE PROJECTS</sub><br><sub>in 5 areas</sub></td>
-<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>479</b><br><sub>COMMITS</sub><br><sub>last 12 months</sub></td>
+<td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>500</b><br><sub>COMMITS</sub><br><sub>last 12 months</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>26</b><br><sub>ACTIVE LATELY</sub><br><sub>projects, last 4 weeks</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>12</b><br><sub>LANGUAGES</sub><br><sub>in active projects</sub></td>
 <td align="center" valign="top" width="16%"><picture><img src="assets/spacer.svg" width="90%" height="1" alt="" align="left"></picture><b>4</b><br><sub>OPEN-SOURCE FORKS</sub><br><sub>4 maintained</sub></td>
@@ -37,14 +37,14 @@ A snapshot of our repositories, 2026-12-25.
 Commits on the default branches of our active projects, the languages they are written in and how they split across areas.
 
 <p align="center">
-  <picture><img src="assets/activity.svg" width="100%" alt="Weekly commits on the default branches of our active projects over the last 52 weeks: 479 in total, at most 216 in one week."></picture>
+  <picture><img src="assets/activity.svg" width="100%" alt="Weekly commits on the default branches of our active projects over the last 52 weeks: 500 in total, at most 233 in one week."></picture>
 </p>
 
 ### Languages
 
-<picture><img src="assets/languages.svg" width="100%" alt="Share of code by language in our active projects: Java 60.8%, TypeScript 31.1%, Rust 2.4%, CSS 2.0%, Python 1.4%, Other 2.3%"></picture>
+<picture><img src="assets/languages.svg" width="100%" alt="Share of code by language in our active projects: Java 66.7%, TypeScript 26.7%, Rust 2.0%, CSS 1.6%, Python 1.2%, Other 1.9%"></picture>
 
-<picture><img src="assets/swatch-0.svg" width="12" height="12" alt=""></picture> Java <b>60.8%</b> &nbsp; <picture><img src="assets/swatch-1.svg" width="12" height="12" alt=""></picture> TypeScript <b>31.1%</b> &nbsp; <picture><img src="assets/swatch-2.svg" width="12" height="12" alt=""></picture> Rust <b>2.4%</b> &nbsp; <picture><img src="assets/swatch-3.svg" width="12" height="12" alt=""></picture> CSS <b>2.0%</b> &nbsp; <picture><img src="assets/swatch-4.svg" width="12" height="12" alt=""></picture> Python <b>1.4%</b> &nbsp; <picture><img src="assets/swatch-5.svg" width="12" height="12" alt=""></picture> Other (Shell, Jinja, JavaScript, Dockerfile, Kotlin, HTML, PLpgSQL) <b>2.3%</b>
+<picture><img src="assets/swatch-0.svg" width="12" height="12" alt=""></picture> Java <b>66.7%</b> &nbsp; <picture><img src="assets/swatch-1.svg" width="12" height="12" alt=""></picture> TypeScript <b>26.7%</b> &nbsp; <picture><img src="assets/swatch-2.svg" width="12" height="12" alt=""></picture> Rust <b>2.0%</b> &nbsp; <picture><img src="assets/swatch-3.svg" width="12" height="12" alt=""></picture> CSS <b>1.6%</b> &nbsp; <picture><img src="assets/swatch-4.svg" width="12" height="12" alt=""></picture> Python <b>1.2%</b> &nbsp; <picture><img src="assets/swatch-5.svg" width="12" height="12" alt=""></picture> Other (Shell, Jinja, JavaScript, Dockerfile, Kotlin, HTML, PLpgSQL) <b>1.9%</b>
 
 <sub>Share of code in our 26 active projects; forks and archived repositories are not counted.</sub>
 
